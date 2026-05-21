@@ -1,22 +1,37 @@
 # Python-generated files
 __pycache__/
 *.py[oc]
+*.pyo
+*.pyd
 build/
 dist/
 wheels/
+*.egg-info/
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# venv / uv
+# Virtual environments
 .venv/
 venv/
-
-# uv
-uv.lock
+myvenv/
+.env/
 
 # macOS
 .DS_Store
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# Output files
+bird_view_output.png
+output/
+outputs/
+
+# Local test media
+test.jpg
+test.jpeg
+test.png
+test.mp4
+test.mov
+
+# Logs
+*.log
